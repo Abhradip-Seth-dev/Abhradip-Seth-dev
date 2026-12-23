@@ -1,12 +1,68 @@
-# 💫 About Me:
-👋 Hey, I’m Abhradip Seth<br><br>🎓 B.Tech CSE (AIML) student at The Neotia University<br>💻 Full Stack Developer (MERN) | C++ & Python Programmer<br>🧠 Exploring AI, Machine Learning, and Backend Engineering<br>⚙️ Strengthening Data Structures & Algorithms to build scalable systems<br><br>⸻<br><br>💡 What I Do<br>	•	Build full-stack web applications using React, Node.js, Express, and MongoDB<br>	•	Write clean, efficient, and modular code focused on scalability<br>	•	Continuously learn and apply new concepts in AI and software design<br>	•	Solve coding problems to sharpen logical and analytical thinking<br><br>⸻<br><br>🚀 Current Focus<br>	•	Mastering DSA and Backend Engineering<br>	•	Building real-world projects that blend AI + Web Development<br>	•	Improving performance, structure, and deployment of full-stack apps<br><br>⸻<br><br>🛠️ Tech Stack<br><br>Languages: C, C++, Python, JavaScript<br>Frontend: React.js, HTML, CSS<br>Backend: Node.js, Express.js<br>Database: MongoDB<br>Tools: Git, GitHub, VS Code, Postman<br><br>⸻<br><br>📫 Let’s Connect<br><br>🌐 LinkedIn￼<br>📧  (https://www.linkedin.com/in/abhradip-seth-22074b34b/)<br>💭 “Keep building. Keep improving. Every line of code compounds.”<br>
+<div align="center">
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Abhradip-Seth-dev&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Abhradip-Seth-dev&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Abhradip-Seth-dev&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=230&section=header&text=Abhradip%20Seth&fontSize=62&fontColor=ffffff&animation=twinkling&desc=Full%20Stack%20AI%20Engineer&descSize=20&descAlignY=72" width="100%" alt="Abhradip Seth, Full Stack AI Engineer"/>
 
----
-[![](https://visitcount.itsvg.in/api?id=Abhradip-Seth-dev&icon=0&color=0)](https://visitcount.itsvg.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhradip-seth-22074b34b/)
+![Profile views](https://komarev.com/ghpvc/?username=Abhradip-Seth-dev&style=for-the-badge&color=7aa2f7)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+## 🖥️ `whoami`
+
+```bash
+abhradip@github:~$ neofetch
+
+   █████╗ ███████╗     user      Abhradip Seth
+  ██╔══██╗██╔════╝     ------------------------------------------
+  ███████║███████╗     OS        B.Tech CSE (AI/ML) v2024-2028
+  ██╔══██║╚════██║     Host      The Neotia University
+  ██║  ██║███████║     Uptime    2nd year, still shipping
+  ╚═╝  ╚═╝╚══════╝     Past      SDE Intern @ Webel Technology
+                       Shell     MERN + Python + C++
+                       Process   DSA, PostgreSQL, Rust
+                       Target    AI/ML Engineer & Full Stack Dev
+
+abhradip@github:~$ cat mindset.txt
+Build it. Break it. Understand it. Build it better.
+```
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,rust&theme=dark" alt="C, C++, Python, JavaScript, TypeScript, Rust"/>
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,threejs&theme=dark" alt="HTML, CSS, React, Next.js, Tailwind, Three.js"/>
+
+**Backend & Database**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres,firebase&theme=dark" alt="Node.js, Express, FastAPI, MongoDB, PostgreSQL, Firebase"/>
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=dark" alt="Git, GitHub, Docker, VS Code, Postman"/>
+
+</div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Abhradip-Seth-dev&theme=tokyonight&show_icons=true&hide_border=true" alt="GitHub stats"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Abhradip-Seth-dev&theme=tokyonight&layout=compact&hide_border=true" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=Abhradip-Seth-dev&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhradip-Seth-dev&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
+
+</div>
+
+<div align="center">
+
+### 🤝 Got an idea? Let's build it.
+
+> *“Keep building. Keep improving. Every line of code compounds.”*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=120&section=footer" width="100%" alt=""/>
+
+</div>
