@@ -16,8 +16,8 @@ abhradip@github:~$ neofetch
   ██╔══██╗██╔════╝     ------------------------------------------
   ███████║███████╗     OS        B.Tech CSE (AI/ML) v2024-2028
   ██╔══██║╚════██║     Host      The Neotia University
-  ██║  ██║███████║     Uptime    2nd year, still shipping
-  ╚═╝  ╚═╝╚══════╝     Past      SDE Intern @ Webel Technology
+  ██║  ██║███████║     Uptime    3rd year, still shipping
+  ╚═╝  ╚═╝╚══════╝     Past      AI/ML Intern @ Kognitive 
                        Shell     MERN + Python + C++
                        Process   DSA, PostgreSQL, Rust
                        Target    AI/ML Engineer & Full Stack Dev
